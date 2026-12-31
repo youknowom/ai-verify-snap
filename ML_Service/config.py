@@ -5,7 +5,7 @@ from pydantic import Field, validator
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8", extra="ignore")
 
-    # API Keys
+    # API Key
     SERP_API_KEY: str = Field(..., description="SerpAPI key is required for reverse image search.")
 
     # CORS
